@@ -25,6 +25,10 @@
 - MongoDB
 - Cloudinary
 - cors
+### .env
+- Cloudinary id,key,secret
+- Mongodb atlas cluster address
+- OpenAI api
 
 ---
 
